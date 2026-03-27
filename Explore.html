@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Explore Cars - Voltix Motors</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: white;
+    }
+    body{
+        animation: fadeln 0.8s ease-in;
+    }
+    @keyframes fadeln{
+        from{
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to{
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00d4ff;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 40px 0;
+      font-size: 40px;
+    }
+
+    /* Car Container */
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      padding: 20px;
+    }
+
+    /* Card */
+    .car {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      width: 280px;
+      padding: 15px;
+      transition: 0.4s;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .car:hover {
+      transform: translateY(-10px) scale(1.03);
+    }
+
+    .car img {
+      width: 100%;
+      border-radius: 15px;
+    }
+
+    .car h2 {
+      margin: 15px 0 5px;
+    }
+
+    .car p {
+      color: #ccc;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 8px 15px;
+      background: #00d4ff;
+      color: black;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: white;
+    }
+    html{
+        scroll-behavior: smooth;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="Explore.html">Explore Cars</a>
+    <a href="Contact.html">Contact</a>
+  </nav>
+
+  <!-- Title -->
+  <h1>Our Car Collection</h1>
+  <section id="cars">
+  <!-- Cars -->
+  <div class="container">
+
+    <div class="car">
+      <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a" alt="Car">
+      <h2>Voltix X1</h2>
+      <p>₹25 Lakhs</p>
+      <a href="#" class="btn">View Details</a>
+    </div>
+
+    <div class="car">
+      <img src="car.png" alt="Car">
+      <h2>Voltix Pro</h2>
+      <p>₹40 Lakhs</p>
+      <a href="#" class="btn">View Details</a>
+    </div>
+
+    <div class="car">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" alt="Car">
+      <h2>Voltix Max</h2>
+      <p>₹60 Lakhs</p>
+      <a href="#" class="btn">View Details</a>
+    </div>
+
+  </div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Car Contact Popup</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f2027;
+}
+
+/* Button */
+.open-btn {
+  padding: 12px 25px;
+  background: #00d4ff;
+  border: none;
+  color: black;
+  cursor: pointer;
+  border-radius: 8px;
+  margin: 50px;
+}
+
+/* Popup Background */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Popup Box */
+.popup-content {
+  width: 400px;
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  position: relative;
+  border: 6px solid #3fb6c6;
+}
+
+/* Close Button */
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* Car Image */
+.car-img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+/* Title */
+h2 {
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+/* Inputs */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 2px solid #cde;
+  outline: none;
+}
+
+/* Button */
+.send-btn {
+  width: 100%;
+  padding: 12px;
+  background: #2d7d7d;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  background: #1f5e5e;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Open Button -->
+<button class="open-btn" onclick="openPopup()">Contact Us</button>
+
+<!-- Popup -->
+<div class="popup" id="popup">
+  <div class="popup-content">
+
+    <span class="close" onclick="closePopup()">&times;</span>
+
+    <!-- Car Image -->
+    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" class="car-img">
+
+    <h2>CONTACT US</h2>
+
+    <input type="text" placeholder="Your name">
+    <input type="email" placeholder="Your e-mail">
+    <textarea placeholder="Your message"></textarea>
+
+    <button class="send-btn">SEND ➜</button>
+
+  </div>
+</div>
+
+<script>
+function openPopup() {
+  document.getElementById("popup").style.display = "flex";
+}
+
+function closePopup() {
+  document.getElementById("popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>
